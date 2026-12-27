@@ -1,0 +1,23 @@
+id: T009
+title: "Rehearse change reversal and exceptions"
+phase: 5
+dependencies: [T006, T007, T008]
+evidence: [R009, S014, S016, S048]
+inputs: ["compatibility.md","signing.md","recovery.md","02-Implementation/Templates/Exception.md"]
+target_paths:
+  - path: work/pqc-pilot/rehearsal.md
+    action: create
+prompt: |
+  In the lab simulate service loss during transition. Demonstrate a permitted failover or safe pause, then restoration. Record owners, alerts, exception expiry and residual risks. Check that an expired exception cannot authorize a rollout.
+  Use only the approved receiving-project lab and redacted records. If an input is missing, record the gap and hold the affected decision.
+exclusions:
+  - No production changes, real customer data, secret export or custom cryptography
+estimate: "5h assuming the scoped fixture, owners and supported tools are available"
+tests:
+  - "Withdraw a candidate route in the fixture. Required traffic never proceeds on an unapproved route. Recheck ability to read both generations after reversal."
+acceptance:
+  - "A timed exercise documents the last compliant release, decision owner, remaining risks and independently reviewed pass or hold."
+rollback: "End the exercise and restore the approved lab state without restoring revoked keys or obsolete state."
+completion_evidence:
+  - Timed rehearsal, alerts and exception decisions
+  - Dated result with reviewer role, unresolved items and evidence location

@@ -1,0 +1,19 @@
+parameter,purpose,category,public_bytes,private_bytes,ciphertext_bytes,shared_secret_bytes,signature_bytes,source_id
+ML-KEM-512,key establishment,1,800,1632,768,32,,S001
+ML-KEM-768,key establishment,3,1184,2400,1088,32,,S001
+ML-KEM-1024,key establishment,5,1568,3168,1568,32,,S001
+ML-DSA-44,signature,2,1312,2560,,,2420,S002
+ML-DSA-65,signature,3,1952,4032,,,3309,S002
+ML-DSA-87,signature,5,2592,4896,,,4627,S002
+SLH-DSA-SHA2-128s,signature,1,32,64,,,7856,S003
+SLH-DSA-SHA2-128f,signature,1,32,64,,,17088,S003
+SLH-DSA-SHA2-192s,signature,3,48,96,,,16224,S003
+SLH-DSA-SHA2-192f,signature,3,48,96,,,35664,S003
+SLH-DSA-SHA2-256s,signature,5,64,128,,,29792,S003
+SLH-DSA-SHA2-256f,signature,5,64,128,,,49856,S003
+SLH-DSA-SHAKE-128s,signature,1,32,64,,,7856,S003
+SLH-DSA-SHAKE-128f,signature,1,32,64,,,17088,S003
+SLH-DSA-SHAKE-192s,signature,3,48,96,,,16224,S003
+SLH-DSA-SHAKE-192f,signature,3,48,96,,,35664,S003
+SLH-DSA-SHAKE-256s,signature,5,64,128,,,29792,S003
+SLH-DSA-SHAKE-256f,signature,5,64,128,,,49856,S003

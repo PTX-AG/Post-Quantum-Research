@@ -1,0 +1,23 @@
+id: T008
+title: "Restore both generations of stored records"
+phase: 4
+dependencies: [T004]
+evidence: [R008, S006, S037, S040]
+inputs: ["profiles.md","Synthetic archive generations and protected test reader","Approved recovery identity"]
+target_paths:
+  - path: work/pqc-pilot/recovery.md
+    action: create
+prompt: |
+  Exercise old and new supported envelope formats in an isolated recovery environment. Use a second reader to verify integrity, historical evidence and access policy. Record time, object counts, unavailable versions and retention restrictions.
+  Use only the approved receiving-project lab and redacted records. If an input is missing, record the gap and hold the affected decision.
+exclusions:
+  - No production changes, real customer data, secret export or custom cryptography
+estimate: "6h assuming the scoped fixture, owners and supported tools are available"
+tests:
+  - "Authorized reads of both generations match fixture digests. Unauthorized access and an unknown format return no plaintext. Repeating a migration creates no duplicate business records."
+acceptance:
+  - "The measured recovery time meets the declared objective, all counts reconcile and a retained approved reader can restore both formats. No historical key is destroyed."
+rollback: "Stop test writes, retain both reader versions and preserve the protected originals."
+completion_evidence:
+  - Restore results, duration and audit references
+  - Dated result with reviewer role, unresolved items and evidence location

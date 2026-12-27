@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "run_id": "example-01",
+  "synthetic": true,
+  "cases": [
+    {
+      "case_id": "A-full",
+      "use_id": "U01",
+      "cohort": "client-lab",
+      "build": "fixture-A",
+      "profile": "TLS13-X25519MLKEM768",
+      "mode": "full",
+      "expectation": "required",
+      "attempted": 100,
+      "approved": 100,
+      "legacy": 0,
+      "unknown": 0,
+      "failed": 0,
+      "identity_errors_accepted": 0,
+      "receipt": "example-receipt-1"
+    },
+    {
+      "case_id": "B-full",
+      "use_id": "U02",
+      "cohort": "gateway-lab",
+      "build": "fixture-B",
+      "profile": "TLS13-X25519MLKEM768",
+      "mode": "full",
+      "expectation": "required",
+      "attempted": 100,
+      "approved": 97,
+      "legacy": 0,
+      "unknown": 2,
+      "failed": 1,
+      "identity_errors_accepted": 0,
+      "receipt": "example-receipt-2"
+    },
+    {
+      "case_id": "A-reject",
+      "use_id": "U01",
+      "cohort": "legacy-peer",
+      "build": "fixture-A",
+      "profile": "TLS13-X25519MLKEM768",
+      "mode": "full",
+      "expectation": "reject",
+      "attempted": 10,
+      "approved": 0,
+      "legacy": 0,
+      "unknown": 0,
+      "failed": 10,
+      "identity_errors_accepted": 0,
+      "receipt": "example-receipt-3"
+    }
+  ]
+}

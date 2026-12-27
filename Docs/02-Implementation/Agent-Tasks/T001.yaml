@@ -1,0 +1,23 @@
+id: T001
+title: "Bound the service and name its owners"
+phase: 1
+dependencies: []
+evidence: [R001, S021, S048]
+inputs: ["Owner-approved service catalog","Data retention and trust requirements"]
+target_paths:
+  - path: work/pqc-pilot/scope.md
+    action: create
+prompt: |
+  Define one synthetic upload flow, the client, gateway, origin, test signer and archive reader. Mark every trust boundary, service owner and approved lab. List which users would be affected by a hold.
+  Use only the approved receiving-project lab and redacted records. If an input is missing, record the gap and hold the affected decision.
+exclusions:
+  - No production changes, real customer data, secret export or custom cryptography
+estimate: "3h assuming the scoped fixture, owners and supported tools are available"
+tests:
+  - "Trace the upload, update and restore journeys on the diagram. An unowned boundary must be visibly unresolved."
+acceptance:
+  - "A dated scope names each owner, data lifetime, permitted lab and exclusions. No live customer endpoints are included."
+rollback: "Withdraw the scope and mark dependent work blocked."
+completion_evidence:
+  - Reviewed diagram and scope decision
+  - Dated result with reviewer role, unresolved items and evidence location

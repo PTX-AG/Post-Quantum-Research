@@ -1,0 +1,23 @@
+id: T007
+title: "Qualify artifact verification and signer rotation"
+phase: 4
+dependencies: [T004]
+evidence: [R007, S002, S019, S039]
+inputs: ["profiles.md","Synthetic signed package and approved test-only keys","Oldest and current test verifiers"]
+target_paths:
+  - path: work/pqc-pilot/signing.md
+    action: create
+prompt: |
+  Test supported artifact verification before changing the lab writer. Record version, signer role, supported encoding, key rotation and emergency image behavior. Separate any historical verification rights from new signing rights.
+  Use only the approved receiving-project lab and redacted records. If an input is missing, record the gap and hold the affected decision.
+exclusions:
+  - No production changes, real customer data, secret export or custom cryptography
+estimate: "6h assuming the scoped fixture, owners and supported tools are available"
+tests:
+  - "An approved package verifies. Wrong signer, modified artifact, obsolete version and missing required signature are rejected. An approved recovery image works after lab rotation."
+acceptance:
+  - "Every required verifier cohort has a result, the rescue route works and no rejected input installs. A missing cohort blocks progression."
+rollback: "Reinstate the known-good verifier fixture and halt signing if no compliant route is available."
+completion_evidence:
+  - Verifier-by-version results and signer rotation receipt
+  - Dated result with reviewer role, unresolved items and evidence location

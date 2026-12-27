@@ -1,0 +1,23 @@
+id: T004
+title: "Select supported profiles and test budgets"
+phase: 2
+dependencies: [T003]
+evidence: [R004, S006, S015, S016, S200]
+inputs: ["policy.md","inventory.csv","02-Implementation/Templates/Supplier-review.md","Approved lab build and supported product documentation"]
+target_paths:
+  - path: work/pqc-pilot/profiles.md
+    action: create
+prompt: |
+  Choose a supported TLS group for each role and a supported test signing format. Capture provider and validator versions, chain, approved service and custody, retry policy, test populations, performance and recovery limits. Record independent supplier gaps.
+  Use only the approved receiving-project lab and redacted records. If an input is missing, record the gap and hold the affected decision.
+exclusions:
+  - No production changes, real customer data, secret export or custom cryptography
+estimate: "6h assuming the scoped fixture, owners and supported tools are available"
+tests:
+  - "Compare the provider claim to the exact build. A capability listed only in a different product tier must remain unverified."
+acceptance:
+  - "Named profiles and peers meet the policy or are explicitly blocked. The owner approves sample sizes and numeric budgets before observations."
+rollback: "Remove the proposed profile decision. Preserve the baseline and any unresolved assurance gaps."
+completion_evidence:
+  - Signed-off test matrix and assurance references
+  - Dated result with reviewer role, unresolved items and evidence location

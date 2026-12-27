@@ -1,0 +1,23 @@
+id: T003
+title: "Resolve obligations and assign priorities"
+phase: 2
+dependencies: [T002]
+evidence: [R003, S007, S041, S241]
+inputs: ["scope.md","inventory.csv","01-Research/data/policy.csv","Applicable contracts and issuer policies"]
+target_paths:
+  - path: work/pqc-pilot/policy.md
+    action: create
+prompt: |
+  Identify the earliest applicable action per use and justify applicability. Calculate the lifetime screen, check CA dependencies, distinguish acquisition and cutover, identify required versus preferred operation and escalate policy conflicts.
+  Use only the approved receiving-project lab and redacted records. If an input is missing, record the gap and hold the affected decision.
+exclusions:
+  - No production changes, real customer data, secret export or custom cryptography
+estimate: "4h assuming the scoped fixture, owners and supported tools are available"
+tests:
+  - "Compare a public CA dependency and a private root case. Recompute one lifetime scenario and confirm issuer and leaf keys are distinct in the review."
+acceptance:
+  - "Every priority use has a source, due date or explicit unknown, owner and decision. Conflicts prevent selection of an affected profile."
+rollback: "Restore the prior decision record and hold affected uses pending authority review."
+completion_evidence:
+  - Policy crosswalk and risk-owner disposition
+  - Dated result with reviewer role, unresolved items and evidence location

@@ -1,0 +1,113 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PQC pilot transport observations, proposed version 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "run_id",
+    "synthetic",
+    "cases"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._-]{1,80}$"
+    },
+    "synthetic": {
+      "type": "boolean",
+      "description": "True for invented example results. Only false with actual approved lab observations."
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "case_id",
+          "use_id",
+          "cohort",
+          "build",
+          "profile",
+          "mode",
+          "expectation",
+          "attempted",
+          "approved",
+          "legacy",
+          "unknown",
+          "failed",
+          "identity_errors_accepted",
+          "receipt"
+        ],
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]{1,80}$"
+          },
+          "use_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]{1,80}$"
+          },
+          "cohort": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]{1,80}$"
+          },
+          "build": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]{1,80}$"
+          },
+          "profile": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]{1,80}$"
+          },
+          "mode": {
+            "enum": [
+              "full",
+              "resumed",
+              "early_data"
+            ]
+          },
+          "expectation": {
+            "enum": [
+              "required",
+              "preferred",
+              "reject"
+            ]
+          },
+          "attempted": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "approved": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "legacy": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "unknown": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "failed": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "identity_errors_accepted": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "receipt": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]{1,80}$"
+          }
+        }
+      }
+    }
+  }
+}

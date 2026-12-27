@@ -1,0 +1,4 @@
+scenario,pilot_hours,rate_usd_per_hour,one_time_labor_usd,recurring_hours_per_quarter,annual_labor_usd,first_year_labor_usd,basis
+low,36,100,3600,3,1200,4800,synthetic labor only
+working,54,150,8100,6,3600,11700,synthetic labor only
+high,108,200,21600,12,9600,31200,synthetic labor only

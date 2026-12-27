@@ -1,0 +1,23 @@
+id: T005
+title: "Observe the baseline and hybrid path"
+phase: 3
+dependencies: [T004]
+evidence: [R005, S200, S202, S250]
+inputs: ["profiles.md","Isolated synthetic client, gateway and origin","02-Implementation/Templates/Trial.example.json"]
+target_paths:
+  - path: work/pqc-pilot/transport.json
+    action: create
+prompt: |
+  Use the receiving project’s approved harness on the isolated fixture. Record baseline and candidate full sessions on both hops. Separate resumed, failed and unknown events. Store only redacted aggregates in the trial contract.
+  Use only the approved receiving-project lab and redacted records. If an input is missing, record the gap and hold the affected decision.
+exclusions:
+  - No production changes, real customer data, secret export or custom cryptography
+estimate: "8h assuming the scoped fixture, owners and supported tools are available"
+tests:
+  - "Reconcile attempt totals by hop, build and mode. Each mandatory successful full connection must show the approved group and valid identity. An exception on hop B must prevent end-to-end credit."
+acceptance:
+  - "All required cohorts have original lab receipts. Unknown required coverage is a hold. The attached interpretation separates transport from authentication."
+rollback: "Restore lab configuration to its approved baseline and pause required traffic if that baseline no longer qualifies."
+completion_evidence:
+  - Per-hop trial file and harness receipt references
+  - Dated result with reviewer role, unresolved items and evidence location

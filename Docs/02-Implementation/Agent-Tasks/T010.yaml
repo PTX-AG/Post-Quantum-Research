@@ -1,0 +1,23 @@
+id: T010
+title: "Issue an independent readiness decision"
+phase: 5
+dependencies: [T009]
+evidence: [R010, S007, S041, S046]
+inputs: ["All predecessor receipts","02-Implementation/Templates/Decision-record.md","02-Implementation/Release-Scope.json"]
+target_paths:
+  - path: work/pqc-pilot/decision.md
+    action: create
+prompt: |
+  Recompute coverage and cost, verify the scope against all nine predecessor receipts, recheck guidance changes and document a go-to-planning or hold decision per use. Assign the next review and list unresolved dependencies.
+  Use only the approved receiving-project lab and redacted records. If an input is missing, record the gap and hold the affected decision.
+exclusions:
+  - No production changes, real customer data, secret export or custom cryptography
+estimate: "4h assuming the scoped fixture, owners and supported tools are available"
+tests:
+  - "Withhold a required receipt in a copy of the record. The decision must become hold. Check that an approved lab result grants no production authority."
+acceptance:
+  - "A second reviewer signs a dated evidence-based decision with no hidden failures, a next action and explicit limits on the claim."
+rollback: "Withdraw the recommendation and retain the evidence and open items for reassessment."
+completion_evidence:
+  - Independent decision record and reconciled task list
+  - Dated result with reviewer role, unresolved items and evidence location

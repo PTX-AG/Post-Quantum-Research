@@ -1,0 +1,1 @@
+use_id,flow_id,environment,owner_role,component,peer_or_consumer,purpose,data_class,confidential_years,replacement_years,trust_until,profile_or_format,provider_version,policy,evidence_state,evidence_ref,review_date,next_action,exception_expiry

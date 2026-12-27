@@ -1,0 +1,23 @@
+id: T002
+title: "Reconcile cryptographic uses"
+phase: 1
+dependencies: [T001]
+evidence: [R002, S021, S022, S037]
+inputs: ["scope.md","01-Research/data/inventory-template.csv","Approved component and provider records"]
+target_paths:
+  - path: work/pqc-pilot/inventory.csv
+    action: create
+prompt: |
+  Copy the header into the private pilot workspace. Give each use a unique ID. Map both TLS hops, peer identities, signing, the recovery reader and all DEK wrappers to their owners. Label unknowns.
+  Use only the approved receiving-project lab and redacted records. If an input is missing, record the gap and hold the affected decision.
+exclusions:
+  - No production changes, real customer data, secret export or custom cryptography
+estimate: "7h assuming the scoped fixture, owners and supported tools are available"
+tests:
+  - "Compare catalog count to mapped assets. Remove a copy of the origin row in a fixture and check that the review flags the gap."
+acceptance:
+  - "Every asset has a record or named gap, no duplicate IDs exist and each observation points to evidence. No key bytes or personal details appear."
+rollback: "Revert the draft inventory and preserve an unresolved discrepancy list."
+completion_evidence:
+  - Denominator, duplicate count and coverage gaps
+  - Dated result with reviewer role, unresolved items and evidence location

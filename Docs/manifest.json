@@ -1,0 +1,254 @@
+{
+  "files": [
+    {
+      "path": "01-Research/01-What-to-protect.md",
+      "bytes": 7284,
+      "sha256": "3d7267b671e0e5a247b63898c8d8917a0bd44f0c060e15fa159b565e26af9889"
+    },
+    {
+      "path": "01-Research/02-Standards-and-assurance.md",
+      "bytes": 9365,
+      "sha256": "a3f45ef37aa370f31b9f7d0fbd585e3e22b4acb547ac43a26da418349e585dc6"
+    },
+    {
+      "path": "01-Research/03-Policy-and-deadlines.md",
+      "bytes": 19950,
+      "sha256": "b0e01a53bf6ffa896c6845712f84c46363053bdd3817d63e8e7aae55f40abddb"
+    },
+    {
+      "path": "01-Research/04-Transport-and-VPN.md",
+      "bytes": 14811,
+      "sha256": "8261919967f7d58f47613e763764089821569c1b35e78e34b8fad83abc7c62b2"
+    },
+    {
+      "path": "01-Research/05-PKI-and-formats.md",
+      "bytes": 17644,
+      "sha256": "46e52dbb42c9e0afe68ae85b65e5317d3a20dd08a71fc71e581de2a2cf1a5ea6"
+    },
+    {
+      "path": "01-Research/06-Runtimes-and-providers.md",
+      "bytes": 16780,
+      "sha256": "5e7cf027322fbe67fc46d6a53e2584084c890a708e00591f6aa73ac312db11d9"
+    },
+    {
+      "path": "01-Research/07-Field-evidence.md",
+      "bytes": 10195,
+      "sha256": "66ff5e75e1d0a2d23046a9d916861ab2e6ee30f01ce6756f9b9d03bc7ee37dc4"
+    },
+    {
+      "path": "01-Research/08-Applications-storage-and-recovery.md",
+      "bytes": 13236,
+      "sha256": "5cd3a8a01821d6403964d9d69a5ddc0a0a82c0d5f13e7d4ec2aaa5f526045d16"
+    },
+    {
+      "path": "01-Research/09-Inventory-and-operations.md",
+      "bytes": 10179,
+      "sha256": "e156e8e66dfbb4eec30b5bb4b49bf9ef068cfe5b4497d286857efab1eb06b83f"
+    },
+    {
+      "path": "01-Research/10-Costs-and-procurement.md",
+      "bytes": 6789,
+      "sha256": "0eba3e8b60c0cc498f55a7c36e06a550dd02ecd249e5b96f016d614150588908"
+    },
+    {
+      "path": "01-Research/Executive-Summary.md",
+      "bytes": 6766,
+      "sha256": "a901abd5c7b8f0437f40a87325dd28f928eef91df3f9e0f7aac0e8b898edc83a"
+    },
+    {
+      "path": "01-Research/Research-Data.xlsx",
+      "bytes": 66283,
+      "sha256": "1c93743c9007d94063ef6128eed5020c0c825f30551860ae11f3318512329519"
+    },
+    {
+      "path": "01-Research/Search-Log.md",
+      "bytes": 11992,
+      "sha256": "c2f85e6338213ae58de68015f171340223ad2b7fc1cc4c8ad6185310197a22ac"
+    },
+    {
+      "path": "01-Research/Source-Coverage.md",
+      "bytes": 7847,
+      "sha256": "89cb5d2c44c58b17a280c5929c7d87f2f71a32b58a2d58e0979889ea3b6b21ad"
+    },
+    {
+      "path": "01-Research/Source-Register.csv",
+      "bytes": 60246,
+      "sha256": "1e543664e82138bfaba655d4cfd169db16ed7d397aca4fce1eff1074ef0f8da2"
+    },
+    {
+      "path": "01-Research/data/cost-scenarios.csv",
+      "bytes": 287,
+      "sha256": "1db208b8662820517bc034f02de29e36d2db0d157150c32632b0ec9c284108d6"
+    },
+    {
+      "path": "01-Research/data/inventory-example.csv",
+      "bytes": 1085,
+      "sha256": "4b48c1b35e1745e10eb2dcbd8ae30ce2d370dda61f2e1a938f824e24e2f55acd"
+    },
+    {
+      "path": "01-Research/data/inventory-template.csv",
+      "bytes": 244,
+      "sha256": "efbd89f1427052a76bafefe5d56133e6fe48b738d3194e796645c7ba9c7fb199"
+    },
+    {
+      "path": "01-Research/data/parameters.csv",
+      "bytes": 1009,
+      "sha256": "8c4314a659dd3bf4b56c341fd6f5c6b7312268978b6c3d5a1d5138e29f5d1084"
+    },
+    {
+      "path": "01-Research/data/platforms.csv",
+      "bytes": 5825,
+      "sha256": "d306481b10b280e9c8286837df7373a2298278fe4d391b8acc7120d61cc1a2eb"
+    },
+    {
+      "path": "01-Research/data/policy.csv",
+      "bytes": 8269,
+      "sha256": "bb089f398d2a9da111af59a22a880fc2d35b8b02ebd6f0f133f1390ef58c80e4"
+    },
+    {
+      "path": "01-Research/data/protocols.csv",
+      "bytes": 5101,
+      "sha256": "a01964977b4a2dcaa6b8f7d728d3ea723b2e15bcb7419cac5e7689278b89acbe"
+    },
+    {
+      "path": "02-Implementation/AGENTS.md",
+      "bytes": 1166,
+      "sha256": "0f8480471a71ef30306455f88bf7a829720e71bb180f9b60d35de8e89bf3ecc1"
+    },
+    {
+      "path": "02-Implementation/Agent-Tasks/T001.yaml",
+      "bytes": 1253,
+      "sha256": "f7d9a8768f243560e24cf6dc28377ad3345dcbe5d55a2146acae757cd07640d0"
+    },
+    {
+      "path": "02-Implementation/Agent-Tasks/T002.yaml",
+      "bytes": 1350,
+      "sha256": "637b0914d2fc11e6bd2d97f9ee4404c6565ec0752f5106ca54d03f7690d7b9a0"
+    },
+    {
+      "path": "02-Implementation/Agent-Tasks/T003.yaml",
+      "bytes": 1432,
+      "sha256": "517b5f395baaa1f4d0d40e33d6d2b6ba35aad4b8df624d140888d29dd90c7a88"
+    },
+    {
+      "path": "02-Implementation/Agent-Tasks/T004.yaml",
+      "bytes": 1487,
+      "sha256": "95a21cc39e91b3928a98791d626b4d2e1da5cdd7af7844318ffa63acd85e6a67"
+    },
+    {
+      "path": "02-Implementation/Agent-Tasks/T005.yaml",
+      "bytes": 1534,
+      "sha256": "ba2be137f1f1d79a5994642a23cf2ba5ad5c7eafa7fa1cfcc1e18a8e2a0048cd"
+    },
+    {
+      "path": "02-Implementation/Agent-Tasks/T006.yaml",
+      "bytes": 1534,
+      "sha256": "5870d9b38efc36ffaf5d121c43d1aa00cab3ad0cbfaf47f029195eba02350631"
+    },
+    {
+      "path": "02-Implementation/Agent-Tasks/T007.yaml",
+      "bytes": 1489,
+      "sha256": "17ea89fbabb052d9d76a624ebe93ae6c20ec87b6062651d8c2dd8b1d3b4e906f"
+    },
+    {
+      "path": "02-Implementation/Agent-Tasks/T008.yaml",
+      "bytes": 1507,
+      "sha256": "28af5098259110c5b4b1dbe255fe75f5bef95e3cc2fe0c434d236463579b24c5"
+    },
+    {
+      "path": "02-Implementation/Agent-Tasks/T009.yaml",
+      "bytes": 1453,
+      "sha256": "1942f09517c4394e813a7aab2e46d5294fec342df4bf8fb6ef3e86297d7c387e"
+    },
+    {
+      "path": "02-Implementation/Agent-Tasks/T010.yaml",
+      "bytes": 1434,
+      "sha256": "ef07c6ef3159f3ec501edd2a66b0da5c2f5b3c83de7c7e11a8860ef38c709611"
+    },
+    {
+      "path": "02-Implementation/Architecture.md",
+      "bytes": 5222,
+      "sha256": "de5ce4d404002f590472fc653e1507bcb5d48d48d54e35825949acd3472b6c27"
+    },
+    {
+      "path": "02-Implementation/Dependency-Graph.json",
+      "bytes": 293,
+      "sha256": "a8558809dbcba1f969c554ffdbe0e5d3da7218e513c9962f1c2aeb04b39edd1e"
+    },
+    {
+      "path": "02-Implementation/PLAN.md",
+      "bytes": 6394,
+      "sha256": "f4b44d282dca0e31f88bf134ef665f306dca4bc864275371114e15c1c156b9d7"
+    },
+    {
+      "path": "02-Implementation/Product-Requirements.md",
+      "bytes": 7663,
+      "sha256": "554bececa2ecac00a92865d992082e646d38dede0135ebea86ede5e4f14509db"
+    },
+    {
+      "path": "02-Implementation/Release-Scope.json",
+      "bytes": 140,
+      "sha256": "04a1406dc9cfcea2791ee94e84d88a4c7f6ef8b6702230a4497ce9340bdcc35a"
+    },
+    {
+      "path": "02-Implementation/Repository-Plan.md",
+      "bytes": 2034,
+      "sha256": "bf23873a03eae140e77b9ae1c6a10db3cf3d40dc5596afee1a8a7d6fe00cde57"
+    },
+    {
+      "path": "02-Implementation/Templates/Decision-record.md",
+      "bytes": 1401,
+      "sha256": "4aad71154217e667bef0951c9d59463452ab36b0d37d1d5973c4218c2a739b50"
+    },
+    {
+      "path": "02-Implementation/Templates/Exception.md",
+      "bytes": 901,
+      "sha256": "1264fa514197b8c01bee76a9bdbfeb4b02cdc9f78ee52637f23d22aff6bcd9aa"
+    },
+    {
+      "path": "02-Implementation/Templates/Inventory-guide.md",
+      "bytes": 2529,
+      "sha256": "b732a8c28f4b758dd535c149195ae2dd5f9599ead6d98173b1d732202d21e74c"
+    },
+    {
+      "path": "02-Implementation/Templates/Project-checklist.md",
+      "bytes": 3269,
+      "sha256": "853235b2140f29b3b4649d84521f1942cbefa2a79cf92bc6b86d654baeeef03f"
+    },
+    {
+      "path": "02-Implementation/Templates/Supplier-review.md",
+      "bytes": 2120,
+      "sha256": "c3f4c853970d1c811affac493a233d42ff24f407e94627b94d420473eaa21211"
+    },
+    {
+      "path": "02-Implementation/Templates/Test-matrix.md",
+      "bytes": 3043,
+      "sha256": "289003ed269750d3433cc23549e423cf74c5c95a6c6dd89e38c41564bafc8167"
+    },
+    {
+      "path": "02-Implementation/Templates/Trial.example.json",
+      "bytes": 1270,
+      "sha256": "ba0c6f9110f45cefeae7c756f026604f609f23aaab3603db86ab9e35fa5be0e3"
+    },
+    {
+      "path": "02-Implementation/Templates/Trial.schema.json",
+      "bytes": 2644,
+      "sha256": "33c58c845fab4ff6553d760d09771eda36329a5ee930f2df9ee15fa3a913e350"
+    },
+    {
+      "path": "Agent-Launch-Guide.md",
+      "bytes": 2454,
+      "sha256": "d730ad09ef0812cbdceee84732b76999e16bf83885eb34a90e871fd1df71cbe2"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 4718,
+      "sha256": "c23fc38887fddfc099199eae792871b9479c95b0967dc9027b03d709ed9341b0"
+    },
+    {
+      "path": "package-info.json",
+      "bytes": 245,
+      "sha256": "3478ea760bcbcd1e017e6602764e3dadb3ac931255d79baacffa4bc92f4e589e"
+    }
+  ]
+}

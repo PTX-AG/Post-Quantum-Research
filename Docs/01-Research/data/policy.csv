@@ -1,0 +1,55 @@
+jurisdiction,audience,authority,date_or_window,action,qualification,sources
+US,Federal non-NSS,OMB direction,2023-05-04 onward,Submit prioritized inventory annually,M-23-02 baseline through 2035 subject to superseding guidance,S106
+US,Covered federal agencies,Executive direction,Within 30 days of 2026-06-22,Name migration lead to OMB and National Cyber Director,Verify prior submission,S100
+US,Federal non-NSS,OMB direction,Within 120 days of 2026-06-24,Submit PQC plan to OMB and ONCD,Verify prior submission and latest implementation instructions,S101
+US,Federal non-NSS,OMB planning guidance,2026–2027,Strategy discovery and planning,"Five phases in body, three referenced in Appendix B",S101
+US,Federal non-NSS,OMB planning guidance,2027–2028,Pilot and begin migration,Overlap with discovery,S101
+US,Federal agencies,Executive direction,2030-01-02,Support TLS 1.3 or successor as soon as practicable,Use applicable OMB or NSA direction. Separate negotiated key exchange,S107 S101
+US,"Non-NSS high value assets, high impact and other OMB-prioritized systems",Executive direction,2030-12-31,Use PQC for key establishment,EO specifies HVAs and high impact systems. NIST applies earlier deadlines to the wider OMB priority cohort,S100 S101 S007
+US,"Non-NSS high value assets, high impact and other OMB-prioritized systems",Executive direction,2031-12-31,Use PQC for digital signatures,EO specifies HVAs and high impact systems. NIST applies earlier deadlines to the wider OMB priority cohort,S100 S101 S007
+US,Other federal non-NSS systems,OMB planning guidance,2035,Complete remaining migration,Risk and commercial availability considered,S101
+US,Public-key algorithms covered in IR 8547,NIST standards transition,After 2030,Deprecation under October baseline,Check successor timetable and earlier agency or application rules,S007 S041
+US,Public-key algorithms covered in IR 8547,NIST standards transition,After 2035,Disallowance under October baseline,Check operation-specific and legacy provisions. December statement announced revision plans,S007 S041
+US,Covered contractors,Rulemaking instruction,2030-12-31 proposed target,Check applicable FAR clauses and final rulemaking,EO orders a proposed rule. No general contractor deadline inferred,S100
+US,National security systems,CNSSP 15 per NSA,2027-01-01,Apply CNSA 2.0 to new acquisitions,Review applicable profile and approved exceptions or contractual transition arrangements,S102 S103
+US,National security systems,CNSSP 15 per NSA,2030-12-31,Phase out equipment and services unable to support CNSA 2.0,Unless an exception is granted,S102
+US,National security systems,CNSSP 15 per NSA,2031-12-31,Use CNSA 2.0 algorithms,Unless otherwise noted. Check profile,S102 S104
+US,Commercial Solutions for Classified,Program plan,2028,Update named capability packages and annex for encryption and signing requirements,Subject to change,S108
+US,Commercial Solutions for Classified,Program plan,2030,All registered solutions to have CNSA 2.0 or other PQ mitigations on every CSfC layer,Subject to change,S108
+UK,Organisations,NCSC guidance,2028,Complete discovery and draft plan,Large estates and critical infrastructure are priority audiences,S109
+UK,"Organisations with high-value data, critical systems or complex dependencies",NCSC guidance,2031-01-01,Complete highest priority actions,December 2026 clarification,S110 S111
+UK,Organisations,NCSC guidance,2035,Complete migration,Niche deployments may require further planning,S109
+EU,Member States,Roadmap recommendation,2026-12-31,Establish national plans and start transition,Check national implementation separately,S112 S113 S114
+EU,High-risk use cases,Roadmap recommendation,2030-12-31,Complete as soon as possible,Risk tier by use case,S112 S114
+EU,Medium and low risk use cases,Roadmap recommendation,2035-12-31,Complete medium risk and as much low risk as feasible,COM(2026) 965 is proposed legislation,S114
+DE,Organisations,Joint guideline,2026-12-31,"Assign owners, create action plans and initial inventory",Check separate binding profiles,S115 S116
+DE,High risk,Joint guideline,2030-12-31,Migrate and prioritize PQ-ready procurement including updates,Separate classified product rules,S116
+DE,Medium and low risk,Joint guideline,2035-12-31,Complete medium risk and low risk where feasible,Confirm sector requirements,S116
+FR,Security products entering qualification,ANSSI stated aim,From 2027,Check new PQC entry requirements,Verify applicable criteria and effective date,S117
+FR,General buyers,ANSSI advice,After 2030,Avoid purchases without PQC,Regulated scope requires separate checks,S117 S118
+NL,Organisations,NCSC guidance,2026-12-03 advice,Begin preparation using EU roadmap,Priority examples include medical data and continuity of essential processes,S134
+IE,Public bodies and essential or important entities,National roadmap,2026-12-31,Reach initial readiness and initiate priority pilots,Read alongside national obligations,S151
+IE,High risk,National roadmap,2030-12-31,Migrate high risk and assess other pilots,Identify supplier dependencies,S151
+IE,Remaining in-scope use cases,National roadmap,2035-12-31,Migrate or mitigate,Document risk acceptance for exceptions,S151
+CA,Covered federal departments and agencies including SSC,Security policy implementation notice,2026-04-01,"Plan, start annual reporting, include required clauses in subsequent contracts with a digital component",Plan scope through Protected B. Contact Cyber Centre for Protected C or classified,S119
+CA,Covered federal departments and agencies including SSC,Security policy implementation notice,2027-04-01,Revise plans for identification,Confirm shared ownership,S119
+CA,Covered federal departments and agencies including SSC,Security policy implementation notice,2028-04-01,"Update inventory, prioritize and begin transition",Coordinate dependencies,S119
+CA,Federal high-priority systems,Security policy implementation notice,2031-12-31,Complete migration,Document effective mitigation,S119 S120
+CA,Remaining covered federal systems,Security policy implementation notice,2035-12-31,Complete migration,Document effective mitigation,S119 S120
+AU,Organisations,ASD advice,2026-12-31,Refine plan and start transition now,Prioritize critical and long-lived data and hard-to-update systems,S121 S122
+AU,Organisations,ASD advice,2028-12-31,Have commenced transition,December 2026 recommends starting now,S121 S122
+AU,Organisations,ASD advice,2030-12-31,Complete transition,Separate ISM controls for procurement and hybrid eligibility,S121 S123
+NZ,Government agencies,NZISM v4.0,2035,Remove non-quantum-safe classical algorithms,Watch for high-risk roadmap,S131 S132
+SG,Organisations exposed to quantum risk,CSA advice,2027,Create migration plan,Start sooner where feasible,S124 S125
+SG,Critical Information Infrastructure owners,CSA requirement,2031-12-31,Complete CII migration,December advisory specifies required scope,S125
+SG,Other exposed organisations,CSA advice,2035,Complete transition,Encouraged,S124 S125
+JP,Government bodies,Strategy goal,2035,"Aim to transition, consider earlier dates for priority systems",Roadmap still in preparation in December brief,S126
+IN,Critical Information Infrastructure,Task force roadmap,2027-12-31,Establish foundations,Check sector requirements,S128
+IN,Critical Information Infrastructure,Task force roadmap,2028-12-31,Migrate high-priority systems,Check sector requirements,S128
+IN,Critical Information Infrastructure,Task force roadmap,2029-12-31,Complete transition,QRA-S planning assumption distinct from mandate,S128 S129 S130
+IN,Enterprises,Task force roadmap,2028-12-31,Establish foundations,Check sector requirements,S128
+IN,Enterprises,Task force roadmap,2030-12-31,Migrate high-priority systems,Check sector requirements,S128
+IN,Enterprises,Task force roadmap,2033-12-31,Complete transition,Planning assumption,S128 S129 S130
+BR,ICP-Brasil,Interview planning horizon,2028,Potential start of infrastructure migration,Detailed market calendar still being prepared,S135
+G7,Financial sector critical systems,Illustrative range,2030–2032,Prioritize critical systems,No binding effect from this roadmap,S127
+G7,Financial sector,Planning reference,2035,Overall transition benchmark,Local regulatory expectations prevail,S127

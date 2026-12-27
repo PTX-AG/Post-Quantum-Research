@@ -1,0 +1,23 @@
+id: T006
+title: "Exercise policy failure and operational limits"
+phase: 3
+dependencies: [T005]
+evidence: [R006, S200, S251, S252]
+inputs: ["profiles.md","transport.json","02-Implementation/Templates/Test-matrix.md"]
+target_paths:
+  - path: work/pqc-pilot/compatibility.md
+    action: create
+prompt: |
+  Use approved test peers with a legacy-only configuration, a nonmatching lab identity and an approved alternate route. Include renewal, retry, cold-start load and constrained path tests. Compare client-visible results with the declared budgets.
+  Use only the approved receiving-project lab and redacted records. If an input is missing, record the gap and hold the affected decision.
+exclusions:
+  - No production changes, real customer data, secret export or custom cryptography
+estimate: "5h assuming the scoped fixture, owners and supported tools are available"
+tests:
+  - "The legacy-only test fails on a mandatory path. The mismatched identity is rejected. The preferred case follows only an explicit exception. Recheck bytes, sample sizes and latency against budgets."
+acceptance:
+  - "No silent fallback or wrong-identity acceptance. Failures, unknowns, resumed sessions and latency distributions are separately reported, with each exceeded budget marked hold."
+rollback: "End the test run, return the fixture to the healthy profile and retain counts for review."
+completion_evidence:
+  - Client and service counters plus policy and budget verdicts
+  - Dated result with reviewer role, unresolved items and evidence location
